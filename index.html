@@ -77,26 +77,42 @@
         <p>Kami menghadirkan berbagai macam produk yang terbuat dari bahan sisa batik, dengan desain yang modern dan kreatif.</p>
 
         <div class = "row">
-            <div class = "menu-card">
-                <img src = "img/menu/m1.jpeg" alt= "Patik" class = "menu-card-img" >
-                <h3 class="menu-card-title">Patik</h3>
-                <p class="menu-card-price">--IDR ....--</p>
-            </div>
-            <div class = "menu-card">
-                <img src = "img/menu/m2.jpeg" alt= "Jibbitzs" class = "menu-card-img" >
-                <h3 class="menu-card-title">Jibbitzs</h3>
-                <p class="menu-card-price">--IDR ....--</p> 
-            </div>
-            <div class = "menu-card">
-                <img src = "img/menu/m3.jpeg" alt= "Tali Batik" class = "menu-card-img" >
-                <h3 class="menu-card-title">Tali Batik</h3>
-                <p class="menu-card-price">--IDR ....--</p> 
-            </div>
-            <div class = "menu-card">
-                <img src = "img/menu/m4.jpeg" alt= "StrapTik" class = "menu-card-img" >
-                <h3 class="menu-card-title">StrapTik</h3>
-                <p class="menu-card-price">--IDR ....--</p>
-            </div>
+            <details class="menu-card">
+                <summary class="menu-card-summary">
+                    <img src="img/menu/m1.jpeg" alt="Sepatu Patik dengan hiasan dekoratif" class="menu-card-img">
+                    <span class="menu-card-title" role="heading" aria-level="3">Patik</span>
+                    <span class="menu-card-price">--IDR ....--</span>
+                    <span class="menu-card-hint">Tekan untuk detail</span>
+                </summary>
+                <p class="menu-card-description">Sepatu dengan hiasan dekoratif yang memberi sentuhan unik pada gaya sehari-hari.</p>
+            </details>
+            <details class="menu-card">
+                <summary class="menu-card-summary">
+                    <img src="img/menu/m2.jpeg" alt="Koleksi aksesori Jibbitzs bermotif" class="menu-card-img">
+                    <span class="menu-card-title" role="heading" aria-level="3">Jibbitzs</span>
+                    <span class="menu-card-price">--IDR ....--</span>
+                    <span class="menu-card-hint">Tekan untuk detail</span>
+                </summary>
+                <p class="menu-card-description">Aksesori kecil bermotif yang bisa dipadukan untuk mempercantik tampilan sepatu.</p>
+            </details>
+            <details class="menu-card">
+                <summary class="menu-card-summary">
+                    <img src="img/menu/m3.jpeg" alt="Tali sepatu bermotif batik" class="menu-card-img">
+                    <span class="menu-card-title" role="heading" aria-level="3">Tali Batik</span>
+                    <span class="menu-card-price">--IDR ....--</span>
+                    <span class="menu-card-hint">Tekan untuk detail</span>
+                </summary>
+                <p class="menu-card-description">Tali sepatu bermotif batik untuk menambahkan aksen budaya pada alas kaki favoritmu.</p>
+            </details>
+            <details class="menu-card">
+                <summary class="menu-card-summary">
+                    <img src="img/menu/m4.jpeg" alt="StrapTik bermotif batik" class="menu-card-img">
+                    <span class="menu-card-title" role="heading" aria-level="3">StrapTik</span>
+                    <span class="menu-card-price">--IDR ....--</span>
+                    <span class="menu-card-hint">Tekan untuk detail</span>
+                </summary>
+                <p class="menu-card-description">Strap bermotif batik yang praktis sebagai aksesori tas dengan sentuhan lokal.</p>
+            </details>
         </div>
         
     </section>
@@ -108,20 +124,27 @@
          <p class="contact-intro">Kami siap membantu Anda dengan pertanyaan atau keluhan yang Anda miliki.</p>
          <div class ="row"> 
             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.092345264993!2d110.38938277585!3d-7.7800329922397555!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a59cf5219d5f5%3A0xdf3e05ed33f672df!2sSekolah%20Olifant!5e0!3m2!1sid!2sid!4v1795861907361!5m2!1sid!2sid" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" class ="map" title="Lokasi CETHIK Up Cycling"></iframe>
-            <form action="">   
+            <form action="https://formsubmit.co/cethikupcycling@gmail.com" method="POST">
+                <input type="hidden" name="_subject" value="Pesan baru dari website CETHIK">
+                <input type="hidden" name="_template" value="table">
                 <div class = "input-group">
                     <i data-feather="user"></i>
-                    <input type ="text" name="nama" placeholder="Nama" aria-label="Nama">
+                    <input type="text" name="name" placeholder="Nama" aria-label="Nama" maxlength="100" required>
                 </div>
                 <div class = "input-group">
                     <i data-feather="mail"></i>
-                    <input type ="email" name="email" placeholder="Email" aria-label="Email">
+                    <input type="email" name="email" placeholder="Email" aria-label="Email" maxlength="254" required>
                 </div>
                 <div class = "input-group">
                     <i data-feather="phone"></i>
-                    <input type ="tel" name="telepon" placeholder="No. HP" aria-label="Nomor telepon">
+                    <input type="tel" name="phone" placeholder="No. HP (opsional)" aria-label="Nomor telepon (opsional)" maxlength="30">
+                </div>
+                <div class="input-group textarea-group">
+                    <i data-feather="message-square"></i>
+                    <textarea name="message" placeholder="Tulis pesan Anda" aria-label="Pesan" maxlength="5000" rows="5" required></textarea>
                 </div>
                 <button type = "submit" class = "btn">Kirim Pesan</button>
+                <p class="form-notice">Pesan dikirim melalui layanan FormSubmit ke email CETHIK.</p>
             </form>
         </div>
     </section>    
@@ -131,7 +154,9 @@
     <!-- Footr Start-->
     <footer>
         <div class ="socials">
-            <a href ="#"><i data-feather="instagram"></i></a>
+            <a href="https://www.instagram.com/cethik_official/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Instagram CETHIK">
+                <i data-feather="instagram"></i>
+            </a>
         </div>
 
         <div class ="links">
