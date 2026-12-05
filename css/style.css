@@ -157,7 +157,7 @@ input:focus-visible {
   min-height: min(82rem, 100svh);
   max-width: 144rem;
   margin: 0 auto;
-  padding: 11rem 7% 7rem;
+  padding: 8rem 7% 2rem;
   background:
     radial-gradient(ellipse at 12% 35%, rgba(205, 176, 127, 0.22), transparent 34rem),
     linear-gradient(135deg, rgba(233, 225, 209, 0.72), rgba(243, 239, 227, 0.2));
@@ -169,7 +169,7 @@ input:focus-visible {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
   gap: clamp(2.4rem, 5vw, 6rem);
-  padding: clamp(2rem, 4vw, 5rem);
+  padding: clamp(1.6rem, 3vw, 3.8rem);
   border: 1px solid var(--line);
   border-radius: 2.8rem;
   background: rgba(255, 255, 255, 0.48);
@@ -182,7 +182,7 @@ input:focus-visible {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: clamp(36rem, 46vw, 60rem);
+  height: clamp(28rem, 36vw, 46rem);
   overflow: hidden;
 }
 
@@ -214,7 +214,7 @@ input:focus-visible {
 }
 
 .hero .content p {
-  margin: 2rem 0 3rem;
+  margin: 1.2rem 0 1.8rem;
   color: var(--muted);
   font-size: clamp(1.5rem, 2vw, 2rem);
   letter-spacing: 0.06em;
@@ -273,33 +273,80 @@ input:focus-visible {
   color: var(--primary);
 }
 
+.about {
+  padding-top: 1.6rem;
+  padding-bottom: 1.2rem;
+}
+
+.about h2 {
+  margin-bottom: 0.8rem;
+}
+
 .about .row {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  grid-template-columns: minmax(0, 1.3fr) repeat(2, minmax(0, 0.8fr));
   align-items: center;
-  gap: clamp(2.4rem, 5vw, 6rem);
+  gap: clamp(1.2rem, 1.6vw, 1.8rem);
   max-width: 120rem;
-  margin: 4rem auto 0;
-}
-
-.about .row .about-img {
-  overflow: hidden;
-  min-height: 36rem;
-  border: 1px solid var(--line);
-  border-radius: 2.8rem;
-  background: var(--surface);
-  box-shadow: var(--shadow);
-}
-
-.about .row .about-img img {
-  width: 100%;
-  height: 100%;
-  min-height: 36rem;
-  object-fit: cover;
+  margin: 3rem auto 0;
 }
 
 .about .row .content {
-  padding: clamp(2.8rem, 4vw, 5rem);
+  grid-column: 1;
+  grid-row: 1;
+  padding: clamp(1.5rem, 1.8vw, 2.2rem);
+}
+
+.about-impact {
+  display: grid;
+  grid-column: 2 / 4;
+  grid-row: 1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(0.8rem, 1.2vw, 1.4rem);
+}
+
+.about-sdg {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 2rem;
+  background: rgba(255, 255, 255, 0.68);
+  box-shadow: var(--shadow);
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.about-sdg:hover {
+  transform: translateY(-0.4rem);
+  box-shadow: 0 2rem 4rem rgba(35, 48, 39, 0.16);
+}
+
+.about-sdg img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.about-sdg figcaption {
+  display: flex;
+  min-height: 5rem;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.3rem;
+  padding: 0.8rem 1rem 1rem;
+  color: var(--ink);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.about-sdg figcaption span {
+  color: var(--muted);
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+
+.about .row .content {
   border: 1px solid var(--line);
   border-radius: 2.8rem;
   background: var(--surface);
@@ -309,19 +356,21 @@ input:focus-visible {
 }
 
 .about .row .content h3 {
-  margin: 0 0 1.6rem;
+  margin: 0 0 0.8rem;
   color: var(--ink);
-  font-size: clamp(2.1rem, 3vw, 3rem);
-  line-height: 1.3;
+  font-size: clamp(1.9rem, 2.1vw, 2.4rem);
+  line-height: 1.25;
 }
 
 .about .row .content p {
-  margin: 0 0 1.2rem;
+  margin: 0 0 0.7rem;
   color: var(--muted);
-  font-size: 1.5rem;
+  font-size: 1.2rem;
+  line-height: 1.5;
 }
 
 .menu {
+  margin-top: 4rem;
   padding-top: 2.4rem;
 }
 
@@ -339,7 +388,7 @@ input:focus-visible {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 2.4rem;
   max-width: 120rem;
-  margin: 4.5rem auto 0;
+  margin: 3rem auto 0;
 }
 
 .menu .row .menu-card {
@@ -609,6 +658,22 @@ footer .credit a {
 
   .about .row {
     grid-template-columns: 1fr 1fr;
+    gap: 1.6rem;
+    margin-top: 1.6rem;
+  }
+
+  .about {
+    padding-top: 1.4rem;
+  }
+
+  .about .row .content {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  .about-impact {
+    grid-column: 1 / -1;
+    grid-row: 2;
   }
 
   .menu .row .menu-card img {
@@ -693,18 +758,45 @@ footer .credit a {
 
   .about .row {
     grid-template-columns: 1fr;
-    gap: 2rem;
-    margin-top: 3rem;
+    gap: 1.4rem;
+    margin-top: 1.4rem;
   }
 
-  .about .row .about-img,
-  .about .row .about-img img {
-    min-height: 30rem;
-    max-height: 42rem;
+  .about-impact {
+    grid-column: 1;
+    grid-row: 2;
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .about-sdg {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.8rem;
+    border-radius: 1.6rem;
+  }
+
+  .about-sdg img {
+    width: clamp(8rem, 27vw, 11rem);
+    flex: 0 0 auto;
+    border-radius: 0.8rem;
+  }
+
+  .about-sdg figcaption {
+    min-height: 0;
+    padding: 0.5rem;
+    font-size: 1.35rem;
+  }
+
+  .about-sdg figcaption span {
+    font-size: 1.05rem;
   }
 
   .about .row .content {
-    padding: 2.6rem;
+    grid-column: 1;
+    grid-row: 1;
+    padding: 1.5rem;
   }
 
   .menu .row {
